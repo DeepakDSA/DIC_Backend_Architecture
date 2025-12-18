@@ -19,3 +19,9 @@ This project solves that problem by:
 #**Architecture Overview**
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/da55af16-0b36-49d5-a4fc-fdf84b64e99c" />
+
+#**Result**
+
+<img width="1280" height="800" alt="Screenshot 2025-12-18 at 6 32 29 pm" src="https://github.com/user-attachments/assets/70585cc4-86cd-4f68-8dbe-f642dd5208c9" />
+<img width="1280" height="800" alt="Screenshot 2025-12-18 at 6 32 53 pm" src="https://github.com/user-attachments/assets/c3cabb70-0782-4977-87e4-eb6766b0a837" />
+
